@@ -10,7 +10,7 @@ const metrics = [
 
 export default function MeasurementSlide() {
   return (
-    <SlideFrame number="08" kicker="Measurement">
+    <SlideFrame number="09" kicker="Measurement">
       <section className={styles.layout}>
         <div className={styles.copy}>
           <h1 className="fade-2">

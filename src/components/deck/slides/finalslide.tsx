@@ -10,7 +10,7 @@ const summary = [
 
 export default function FinalSlide() {
   return (
-    <SlideFrame number="09" kicker="Final Takeaway">
+    <SlideFrame number="10" kicker="Final Takeaway">
       <section className={styles.layout}>
         <div className={styles.copy}>
           <h1 className="fade-2">

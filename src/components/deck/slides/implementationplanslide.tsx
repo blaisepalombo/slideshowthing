@@ -11,7 +11,7 @@ const steps = [
 
 export default function ImplementationPlanSlide() {
   return (
-    <SlideFrame number="07" kicker="Implementation Plan">
+    <SlideFrame number="08" kicker="Implementation Plan">
       <section className={styles.layout}>
         <div className={styles.copy}>
           <h1 className="fade-2">

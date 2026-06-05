@@ -10,6 +10,7 @@ import AiSearchShiftSlide from "./slides/aisearchshiftslide";
 import AeoGeoSlide from "./slides/aeogeoslide";
 import AiPlatformsSlide from "./slides/aiplatformsslide";
 import SchemaSlide from "./slides/schemaslide";
+import ProductToSourceSlide from "./slides/producttosourceslide";
 import ImplementationPlanSlide from "./slides/implementationplanslide";
 import MeasurementSlide from "./slides/measurementslide";
 import FinalSlide from "./slides/finalslide";
@@ -22,6 +23,7 @@ const slides = [
   AeoGeoSlide,
   AiPlatformsSlide,
   SchemaSlide,
+  ProductToSourceSlide,
   ImplementationPlanSlide,
   MeasurementSlide,
   FinalSlide,

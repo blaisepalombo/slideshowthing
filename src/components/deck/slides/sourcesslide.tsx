@@ -54,7 +54,7 @@ const sources = [
 
 export default function SourcesSlide() {
   return (
-    <SlideFrame number="10" kicker="Research Base">
+    <SlideFrame number="11" kicker="Research Base">
       <section className={styles.layout}>
         <div className={styles.intro}>
           <h1 className="fade-2">Sources used to build this strategy.</h1>

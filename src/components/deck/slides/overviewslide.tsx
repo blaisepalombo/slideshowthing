@@ -15,7 +15,7 @@ export default function OverviewSlide() {
           <h1 className="fade-2">Search is shifting from links to answers.</h1>
 
           <p className={`${styles.lead} fade-3`}>
-            This shows how a website can be optimized for traditional
+            This project shows how a website can be optimized for traditional
             search and AI answer engines. The main idea is simple: make content
             easy to discover, easy to understand, and strong enough to be cited
             when AI systems build an answer.
